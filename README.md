@@ -1,23 +1,23 @@
-[![arckhe-pha2030 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pha2030/)
-
 # arckhe-pha2030 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-pha2030](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pha2030/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-pha2030/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-pha2030/](https://linnoff88-dev.github.io/arckhe-pha2030/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `index.html`
 
-## Navegação
+## Na mesma família (N15)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-pha2030/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-pha2030)
+Outros projetos do núcleo **N15** — Relatórios / novidades / visões sobre o estado da IA:
+
+- [ai](https://linnoff88-dev.github.io/arckhe-ai/)
+- [fdf](https://linnoff88-dev.github.io/arckhe-fdf/)
+- [prof2030-auditor](https://linnoff88-dev.github.io/arckhe-prof2030-auditor/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-pha2030](https://github.com/linnoff88-dev/arckhe-pha2030)
+ARCKHÉ AI · [arckhe-pha2030](https://github.com/linnoff88-dev/arckhe-pha2030)
